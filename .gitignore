@@ -1,0 +1,24 @@
+.DS_Store
+.vscode/
+# C++ build
+*.o
+*.obj
+*.so
+*.a
+*.exe
+*.out
+
+# CMake build folders
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+
+# Others
+*.log
+*.swp
